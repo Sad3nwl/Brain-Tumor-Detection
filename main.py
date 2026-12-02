@@ -25,7 +25,6 @@ test_path ="archive/Brain_Tumor_Datasets/test"
 IMG_SIZE = (128,128)
 BATCH_SIZE = 32
 EPOCHS = 20
-
 # =========================
 # Count Images
 # =========================
@@ -35,22 +34,17 @@ yes_count = len(
         os.path.join(train_path, "yes")
     )
 )
-
 no_count = len(
     os.listdir(
         os.path.join(train_path, "no")
     )
 )
-
 print("Training YES images:", yes_count)
 print("Training NO images:", no_count)
-
 # =========================
 # Brightness Analysis
 # =========================
-
 image_paths = []
-
 for folder in [
 
     os.path.join(train_path, "yes"),
