@@ -75,7 +75,7 @@ for path in image_paths:
     brightness_values.append(
         np.mean(gray)
     )
-
+# figure 
 plt.figure(figsize=(8,6))
 
 plt.hist(brightness_values)
