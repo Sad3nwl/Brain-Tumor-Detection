@@ -104,9 +104,23 @@ Change `img_path` in `gradcam_vis.py` if that exact image is not present in your
 | `brain_tumor_model.keras` | Saved trained model used by the Grad-CAM script |
 | `confusion_matrix.png` | Confusion matrix plot generated during evaluation |
 
-## Requirements
+## Libraries & Frameworks
 
-Install the Python packages used by the scripts:
+The following libraries are used in the project for image processing, deep learning, numerical operations, visualization, and model evaluation.
+
+<p align="center">
+  <img src="./assets/libraries.svg" alt="Libraries used: TensorFlow and Keras, OpenCV, NumPy, Matplotlib, and scikit-learn" width="100%" />
+</p>
+
+| Library | Purpose |
+|---|---|
+| **TensorFlow / Keras** | Building, training, and loading the MobileNetV2 model; image data generators and callbacks |
+| **OpenCV (cv2)** | Reading MRI images, brightness analysis, resizing, and Grad-CAM heatmap overlays |
+| **NumPy** | Numerical operations and image-array processing |
+| **Matplotlib** | Plotting brightness distribution, training curves, confusion matrix, and Grad-CAM results |
+| **scikit-learn** | Generating the classification report and confusion matrix |
+
+### Installation
 
 ```bash
 pip install tensorflow opencv-python numpy matplotlib scikit-learn
